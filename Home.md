@@ -15,4 +15,7 @@ _Não é apenas um simples jogo, mas sim um jogo sendo desenvolvido entre amigos
 
 _It's not just a simple game, but a game being developed between friends!_
 
+# See Also
+* [Documentation](Documentation)
+
 ___
