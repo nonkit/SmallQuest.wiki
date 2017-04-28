@@ -3,9 +3,9 @@ Welcome to the SmallQuest wiki!
 # Small Quest
 Small Quest is a text base adventure game written in Microsoft Small Basic programming language.
 
-![](Home_Game%20Menu%200.8.02a.png)
+[[https://github.com/nonkit/SmallQuest/wiki/Home_Game Menu 0.8.02a.PNG]]
 
-![](Home_Characters%200.8.02a.png)
+[[https://github.com/nonkit/SmallQuest/wiki/Home_Characters 0.8.02a.png]]
 
 **Em desenvolvimento!**
 
