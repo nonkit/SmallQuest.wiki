@@ -3,32 +3,32 @@ for Small Quest
 Version 1
 
 ## Language Files
-**File name**
-en-US.dat
-pt-BR.dat
-ja-JP.dat
-
-**Encode**
-  UTF-8
-
+**File name**<br>
+en-US.dat<br>
+pt-BR.dat<br>
+ja-JP.dat<br>
+<br>
+**Encode**<br>
+  UTF-8<br>
+<br>
 **File Format**
-Line break (CR+LF) separated Array Literal.
-index=data;
+Line break (CR+LF) separated Array Literal.<br>
+index=data;<br>
 
 ## Scenario Files
-**File name**
-N and M are numbers to represent a scene.
-sN-M_en-US.dat
-sN-M_pt-BR.dat
-sN-M_ja-JP.dat
-
-**Encode**
-  UTF-8
+**File name**<br>
+N and M are numbers to represent a scene.<br>
+sN-M_en-US.dat<br>
+sN-M_pt-BR.dat<br>
+sN-M_ja-JP.dat<br>
+<br>
+**Encode**<br>
+  UTF-8<br>
 
 **File Format**
-Line break (CR+LF) separated Array Literal.
-index=data;
-Now there are 8 commands.
+Line break (CR+LF) separated Array Literal.<br>
+index=data;<br>
+Now there are 8 commands.<br>
 * comment - remainder (index is "comment")
 * caption - to show caption (index is line number, data is "caption:<text>")
 * Diggory - to show Diggory's talk  (index is line number, data is "Diggory:<text>")
@@ -39,17 +39,19 @@ Now there are 8 commands.
 * end - to show ending and go back to Game Menu  (index is line number, data is "end")
 
 ## Progress File
-**File name**
-progress.dat
+**File name**<br>
+progress.dat<br>
 
-**Encode**
-  ASCII
+**Encode**<br>
+  ASCII<br>
 
-**File Format**
-  This file is a text file which contains following two lines.
-  s1-1 (scene number)
-  1 (line number)
+**File Format**<br>
+  This file is a text file which contains following two lines.<br>
+  s1-1 (scene number)<br>
+  1 (line number)<br>
+
 ----
 ## See Also
 * [Small Basic: Literal](http://social.technet.microsoft.com/wiki/contents/articles/31285.small-basic-literal.aspx)
+
 ----
